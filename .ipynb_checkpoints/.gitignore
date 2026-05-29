@@ -1,0 +1,6 @@
+ml-latest-small/
+movielens.zip
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.ipynb
